@@ -1,0 +1,8 @@
+{
+  "version":"2.0.0",
+  "tasks":[
+    {"label":"ReconAgent: Backend","type":"process","command":"${workspaceFolder}/backend/.venv/bin/python","windows":{"command":"${workspaceFolder}\\backend\\.venv\\Scripts\\python.exe"},"args":["-m","uvicorn","app.main:app","--host","127.0.0.1","--port","8000","--reload"],"options":{"cwd":"${workspaceFolder}/backend"},"problemMatcher":[],"presentation":{"panel":"dedicated"}},
+    {"label":"ReconAgent: Frontend","type":"shell","command":"npm run dev","options":{"cwd":"${workspaceFolder}/frontend"},"problemMatcher":[],"presentation":{"panel":"dedicated"}},
+    {"label":"ReconAgent: Run both","dependsOn":["ReconAgent: Backend","ReconAgent: Frontend"],"dependsOrder":"parallel","problemMatcher":[]}
+  ]
+}

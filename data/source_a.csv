@@ -1,0 +1,10 @@
+Invoice ID,Customer,Amount,Currency,Status
+INV-001,Acme Demo,1500.00,INR,OPEN
+INV-002,Blue Demo,2200.00,INR,OPEN
+INV-003,Coral Demo,300.00,INR,PAID
+INV-004,Delta Demo,400.00,INR,OPEN
+INV-004,Delta Demo,400.00,INR,OPEN
+INV-005,Echo Demo,not-a-number,INR,OPEN
+INV-006,Foxtrot Demo,600.00,INR,OPEN
+,Missing Demo,75.00,INR,OPEN
+INV-008,Hotel Demo,100.00,INR,OPEN

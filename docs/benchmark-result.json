@@ -1,0 +1,23 @@
+{
+  "scope": "deterministic engine only",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds": 0.0545,
+  "summary": {
+    "left_rows": 10000,
+    "right_rows": 10000,
+    "groups": 10000,
+    "matched": 9900,
+    "exceptions": 100,
+    "counts": {
+      "MATCHED": 9900,
+      "VALUE_MISMATCH": 100,
+      "INVALID_VALUE": 0,
+      "MISSING_LEFT": 0,
+      "MISSING_RIGHT": 0,
+      "DUPLICATE_KEY": 0,
+      "MISSING_KEY": 0
+    },
+    "match_rate": 99.0
+  }
+}

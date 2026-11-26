@@ -1,0 +1,23 @@
+# Credentials and local data
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Node
+node_modules/
+dist/
+# OS/editor
+.DS_Store
+Thumbs.db
+# User-generated datasets / reports
+local-data/
+reports/
